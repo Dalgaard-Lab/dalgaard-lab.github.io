@@ -2,7 +2,7 @@
 
 Welcome to our research laboratory.
 
-![The Dalgaard Lab](Filterhjul.jpg)
+<img src="Filterhjul.jpg" alt="T** Dalgaard Lab" width="500">
 
 ## Research
 

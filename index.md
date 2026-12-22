@@ -6,6 +6,8 @@ Welcome to our research laboratory.
 
 Information about our research.
 
+![The Dalgaard Lab](lab-photo.jpg)
+
 ## Team
 
 Meet our laboratory members.

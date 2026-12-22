@@ -1,7 +1,8 @@
 # The Dalgaard Lab
 
 Welcome to our research laboratory.
-![The Dalgaard Lab](Mitomir word association square.jpg)
+
+![The Dalgaard Lab](Filterhjul.jpg)
 
 ## Research
 

@@ -6,7 +6,7 @@ Welcome to our research laboratory.
 
 Information about our research.
 
-![The Dalgaard Lab](lab-photo.jpg)
+![The Dalgaard Lab](Mitomir word association square.jpg)
 
 ## Team
 
